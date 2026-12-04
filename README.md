@@ -57,13 +57,8 @@
 | :--- | :--- | :--- |
 | **⛏️ CoalGuard** | Smart governance and monitoring platform for coal mine operations with full-stack data tracking. | React, Node.js, Express, MongoDB, Vercel |
 | **☕ Zaika Cafe App** | Dine-in digital ordering web application with interactive menu browsing and order flow. | HTML, CSS, JavaScript, GitHub Pages |
-| **🏫 Higher-Ed ERP System** | Academic scheduling and course management portal featuring dedicated student and admin dashboards. | Full-Stack Web (Frontend + Backend API) |
+
 
 ---
 
-### 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=styledbyrajesh-dot&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=styledbyrajesh-dot&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</div>
